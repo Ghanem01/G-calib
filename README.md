@@ -51,8 +51,8 @@ A-calibration statistic by $O_p(n^{-1/2})$, so it has the same asymptotic $\chi^
 Python 3.9+.
 
 ```bash
-git clone [<this-repository>](https://github.com/Ghanem01/G-calib.git)
-cd g-calib
+git clone https://github.com/Ghanem01/G-calib.git
+cd G-calib
 pip install -r requirements.txt
 ```
 
