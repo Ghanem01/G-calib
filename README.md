@@ -51,7 +51,7 @@ A-calibration statistic by $O_p(n^{-1/2})$, so it has the same asymptotic $\chi^
 Python 3.9+.
 
 ```bash
-git clone <this-repository>
+git clone [<this-repository>](https://github.com/Ghanem01/G-calib.git)
 cd g-calib
 pip install -r requirements.txt
 ```
@@ -123,7 +123,3 @@ Every configuration uses its own NumPy generator seeded by a `SeedSequence` buil
 seed and the configuration values, so each result can be reproduced independently. Computations
 run on CPU only.
 
-## Not yet included
-
-- The script for Figures 1 and 3 (power as a function of λ).
-- Table 5 (K = 5 and K = 20 intervals): `run_ag_type1_table_K10.py` currently only accepts K = 10.
